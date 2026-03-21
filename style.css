@@ -1,0 +1,1160 @@
+/* ================================================
+   CARNIVORE SECURITY — style.css
+   Kleurenpalet: zwart & wit
+   ================================================ */
+
+/* ------------------------------------------------
+   CUSTOM PROPERTIES
+------------------------------------------------ */
+:root {
+  --zwart:         #060606;
+  --donker:        #0d0d0d;
+  --panel:         #111111;
+  --panel-hover:   #181818;
+  --border:        #222222;
+  --border-licht:  #2e2e2e;
+  --wit:           #f8f8f5;
+  --wit-zacht:     #e8e8e4;
+  --grijs-licht:   #bbbbbb;
+  --grijs:         #777777;
+  --grijs-donker:  #444444;
+
+  --font-kop:      'Georgia', 'Times New Roman', serif;
+  --font-body:     'Trebuchet MS', 'Segoe UI', Helvetica, sans-serif;
+
+  --max:           1180px;
+  --tr:            all 0.24s ease;
+  --radius:        0px;
+}
+
+/* ------------------------------------------------
+   RESET & BASE
+------------------------------------------------ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background: var(--zwart);
+  color: var(--wit);
+  font-family: var(--font-body);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ------------------------------------------------
+   UTILITY
+------------------------------------------------ */
+.container {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* ------------------------------------------------
+   KNOPPEN
+------------------------------------------------ */
+.knop {
+  display: inline-block;
+  padding: 13px 30px;
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: var(--tr);
+  border: 2px solid transparent;
+  white-space: nowrap;
+}
+
+.knop--wit {
+  background: var(--wit);
+  color: var(--zwart);
+  border-color: var(--wit);
+}
+
+.knop--wit:hover {
+  background: transparent;
+  color: var(--wit);
+}
+
+.knop--lijn {
+  background: transparent;
+  color: var(--grijs-licht);
+  border: 1px solid var(--border-licht);
+}
+
+.knop--lijn:hover {
+  border-color: var(--wit);
+  color: var(--wit);
+}
+
+/* ------------------------------------------------
+   SECTIE-GEMEENSCHAPPELIJK
+------------------------------------------------ */
+.sectie {
+  padding: 100px 0;
+}
+
+.sectie__label {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--grijs);
+  margin-bottom: 14px;
+}
+
+.sectie__streep {
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: var(--wit);
+  margin-bottom: 24px;
+}
+
+.sectie__titel {
+  font-family: var(--font-kop);
+  font-size: clamp(1.7rem, 3vw, 2.6rem);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--wit);
+  margin-bottom: 18px;
+}
+
+.sectie__intro {
+  font-size: 0.95rem;
+  color: var(--grijs-licht);
+  max-width: 580px;
+  line-height: 1.9;
+}
+
+.sectie__hoofd {
+  margin-bottom: 56px;
+}
+
+/* ------------------------------------------------
+   HEADER
+------------------------------------------------ */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: rgba(6, 6, 6, 0.97);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  height: 68px;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.header__logo-schild {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--wit);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.header__logo-schild svg {
+  width: 15px;
+  height: 17px;
+  fill: var(--wit);
+}
+
+.header__logo-naam {
+  font-family: var(--font-kop);
+  font-size: 0.95rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--wit);
+}
+
+/* Navigatie */
+.nav__lijst {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav__link {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--grijs);
+  transition: var(--tr);
+}
+
+.nav__link:hover {
+  color: var(--wit);
+}
+
+/* Acties rechts */
+.header__acties {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header__tel {
+  font-size: 13px;
+  color: var(--grijs-licht);
+  transition: var(--tr);
+}
+
+.header__tel:hover {
+  color: var(--wit);
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 36px;
+  height: 36px;
+  background: none;
+  border: 1px solid var(--border-licht);
+  cursor: pointer;
+  padding: 8px;
+}
+
+.hamburger__lijn {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: var(--wit);
+  transition: var(--tr);
+}
+
+.hamburger.is-actief .hamburger__lijn:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.hamburger.is-actief .hamburger__lijn:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.is-actief .hamburger__lijn:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+/* ------------------------------------------------
+   MOBIEL MENU
+------------------------------------------------ */
+.mobiel-menu {
+  display: none;
+  position: fixed;
+  top: 68px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--zwart);
+  border-top: 1px solid var(--border);
+  z-index: 190;
+  padding: 40px 28px;
+  flex-direction: column;
+  gap: 32px;
+  overflow-y: auto;
+}
+
+.mobiel-menu.is-open {
+  display: flex;
+}
+
+.mobiel-menu__lijst {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mobiel-menu__link {
+  display: block;
+  padding: 14px 0;
+  font-family: var(--font-kop);
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--grijs-licht);
+  border-bottom: 1px solid var(--border);
+  transition: var(--tr);
+}
+
+.mobiel-menu__link:hover {
+  color: var(--wit);
+  padding-left: 8px;
+}
+
+.mobiel-menu__cta {
+  align-self: flex-start;
+}
+
+/* ------------------------------------------------
+   HERO
+------------------------------------------------ */
+.hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 0 100px;
+  overflow: hidden;
+  background: var(--zwart);
+}
+
+.hero__raster {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+}
+
+.hero__raster::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 70% at 50% 50%, transparent 25%, var(--zwart) 100%);
+}
+
+.hero__deco {
+  position: absolute;
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-kop);
+  font-size: clamp(120px, 22vw, 220px);
+  color: rgba(255, 255, 255, 0.022);
+  line-height: 1;
+  letter-spacing: -8px;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+.hero__inhoud {
+  position: relative;
+  z-index: 2;
+}
+
+.hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 32px;
+  font-size: 9px;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: var(--grijs);
+}
+
+.hero__eyebrow-lijn {
+  display: block;
+  width: 32px;
+  height: 1px;
+  background: var(--grijs);
+  flex-shrink: 0;
+}
+
+.hero__kop {
+  font-family: var(--font-kop);
+  font-size: clamp(2.4rem, 6vw, 4.4rem);
+  font-weight: 400;
+  line-height: 1.08;
+  color: var(--wit);
+  margin-bottom: 28px;
+  max-width: 700px;
+}
+
+.hero__kop em {
+  font-style: italic;
+  color: rgba(248, 248, 245, 0.5);
+}
+
+.hero__tekst {
+  font-size: 1rem;
+  color: var(--grijs-licht);
+  max-width: 480px;
+  line-height: 1.9;
+  margin-bottom: 44px;
+}
+
+.hero__knoppen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 64px;
+}
+
+.hero__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding-top: 36px;
+  border-top: 1px solid var(--border);
+}
+
+.hero__stat-getal {
+  display: block;
+  font-family: var(--font-kop);
+  font-size: 1.85rem;
+  color: var(--wit);
+  line-height: 1;
+}
+
+.hero__stat-label {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--grijs);
+  margin-top: 5px;
+}
+
+/* ------------------------------------------------
+   URGENTIE-BALK
+------------------------------------------------ */
+.urgentie-balk {
+  background: var(--wit);
+  padding: 14px 28px;
+}
+
+.urgentie-balk__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.urgentie-balk__tekst {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--zwart);
+}
+
+.urgentie-balk__tel {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--zwart);
+  transition: var(--tr);
+}
+
+.urgentie-balk__tel:hover {
+  opacity: 0.6;
+}
+
+/* ------------------------------------------------
+   DIENSTEN
+------------------------------------------------ */
+.diensten {
+  background: var(--donker);
+  border-bottom: 1px solid var(--border);
+}
+
+.diensten__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+}
+
+.dienst {
+  background: var(--panel);
+  padding: 36px 30px;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.22s ease;
+}
+
+.dienst:hover {
+  background: var(--panel-hover);
+}
+
+.dienst::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--wit);
+  transition: width 0.35s ease;
+}
+
+.dienst:hover::after {
+  width: 100%;
+}
+
+.dienst--uitgelicht {
+  border-left: 1px solid var(--wit);
+}
+
+.dienst__nr {
+  font-family: var(--font-kop);
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--grijs-donker);
+  margin-bottom: 18px;
+}
+
+.dienst__titel {
+  font-family: var(--font-kop);
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--wit);
+  margin-bottom: 10px;
+}
+
+.dienst__tekst {
+  font-size: 0.88rem;
+  color: var(--grijs);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.dienst__link {
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--grijs-licht);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: var(--tr);
+}
+
+.dienst__link:hover {
+  color: var(--wit);
+  gap: 10px;
+}
+
+/* ------------------------------------------------
+   WAAROM WIJ
+------------------------------------------------ */
+.waarom {
+  background: var(--zwart);
+}
+
+.waarom__layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.waarom__punten {
+  display: flex;
+  flex-direction: column;
+  margin-top: 40px;
+}
+
+.waarom__punt {
+  display: flex;
+  gap: 18px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.waarom__punt:last-child {
+  border-bottom: none;
+}
+
+.waarom__punt-nr {
+  flex-shrink: 0;
+  font-family: var(--font-kop);
+  font-size: 11px;
+  color: var(--grijs-donker);
+  width: 26px;
+  padding-top: 4px;
+}
+
+.waarom__punt-titel {
+  font-family: var(--font-kop);
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--wit);
+  margin-bottom: 6px;
+}
+
+.waarom__punt-tekst {
+  font-size: 0.88rem;
+  color: var(--grijs);
+  line-height: 1.8;
+}
+
+/* Visueel kader */
+.waarom__visueel {
+  position: relative;
+}
+
+.waarom__kader {
+  aspect-ratio: 3 / 4;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 36px;
+}
+
+.waarom__kader-deco {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  font-family: var(--font-kop);
+  font-size: 11rem;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.03);
+  user-select: none;
+  letter-spacing: -6px;
+}
+
+.waarom__kader-lijn {
+  width: 1px;
+  height: 80px;
+  background: linear-gradient(to bottom, transparent, var(--grijs-donker));
+  margin-bottom: 24px;
+}
+
+.waarom__kader-stat {
+  margin-bottom: 14px;
+}
+
+.waarom__kader-getal {
+  display: block;
+  font-family: var(--font-kop);
+  font-size: 2.8rem;
+  color: var(--wit);
+  line-height: 1;
+}
+
+.waarom__kader-label {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--grijs);
+  margin-top: 6px;
+}
+
+.waarom__kader-voet {
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--grijs-donker);
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  width: 100%;
+  display: block;
+}
+
+.waarom__kader-accent {
+  position: absolute;
+  bottom: -12px;
+  right: -12px;
+  width: 60px;
+  height: 60px;
+  border: 1px solid var(--border-licht);
+  z-index: -1;
+}
+
+/* ------------------------------------------------
+   OVER ONS
+------------------------------------------------ */
+.over-ons {
+  background: var(--donker);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.over-ons__layout {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.over-ons__cta {
+  display: inline-block;
+  margin-top: 32px;
+}
+
+.over-ons__tekst {
+  font-size: 0.93rem;
+  color: var(--grijs-licht);
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.over-ons__kenmerken {
+  margin-top: 28px;
+}
+
+.over-ons__kenmerk {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.88rem;
+  color: var(--grijs-licht);
+}
+
+.over-ons__kenmerk:last-child {
+  border-bottom: none;
+}
+
+.over-ons__kenmerk::before {
+  content: '';
+  display: block;
+  width: 4px;
+  height: 4px;
+  background: var(--wit);
+  flex-shrink: 0;
+}
+
+.over-ons__citaat {
+  margin-top: 36px;
+  padding: 24px 24px 24px 20px;
+  border-left: 1px solid var(--wit);
+  background: var(--panel);
+}
+
+.over-ons__citaat p {
+  font-family: var(--font-kop);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--wit-zacht);
+  line-height: 1.75;
+}
+
+.over-ons__citaat cite {
+  display: block;
+  margin-top: 10px;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--grijs);
+  font-style: normal;
+}
+
+/* ------------------------------------------------
+   CTA BANNER
+------------------------------------------------ */
+.cta {
+  background: var(--zwart);
+  padding: 100px 0;
+}
+
+.cta__banner {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  padding: 56px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta__banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--wit), transparent);
+}
+
+.cta__banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.01) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.01) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+}
+
+.cta__tekst {
+  position: relative;
+  z-index: 1;
+}
+
+.cta__kop {
+  font-family: var(--font-kop);
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-weight: 400;
+  color: var(--wit);
+  margin-bottom: 8px;
+}
+
+.cta__sub {
+  font-size: 0.9rem;
+  color: var(--grijs);
+}
+
+.cta__knoppen {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-shrink: 0;
+  min-width: 200px;
+}
+
+.cta__knoppen .knop {
+  text-align: center;
+  width: 100%;
+}
+
+/* ------------------------------------------------
+   CONTACT
+------------------------------------------------ */
+.contact {
+  background: var(--donker);
+  border-top: 1px solid var(--border);
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 56px;
+  margin-top: 56px;
+}
+
+.contact__blok-titel {
+  font-family: var(--font-kop);
+  font-size: 0.92rem;
+  font-weight: 400;
+  color: var(--wit);
+  padding-bottom: 14px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact__blok-titel::before {
+  content: '';
+  display: block;
+  width: 16px;
+  height: 1px;
+  background: var(--wit);
+}
+
+.contact__intro {
+  font-size: 0.88rem;
+  color: var(--grijs);
+  line-height: 1.85;
+  margin-bottom: 28px;
+}
+
+.contact__lijst {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.contact__item-icoon {
+  font-size: 11px;
+  color: var(--grijs);
+  margin-top: 3px;
+  flex-shrink: 0;
+  width: 14px;
+}
+
+.contact__item-label {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--grijs-donker);
+  margin-bottom: 2px;
+}
+
+.contact__item-waarde {
+  font-size: 0.9rem;
+  color: var(--grijs-licht);
+  transition: var(--tr);
+}
+
+.contact__item-waarde:hover {
+  color: var(--wit);
+}
+
+.contact__adhoc {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  padding: 12px 14px;
+  border: 1px solid var(--border-licht);
+  background: var(--panel);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--grijs-licht);
+}
+
+.contact__adhoc-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--wit);
+  border-radius: 50%;
+  flex-shrink: 0;
+  animation: puls 2.4s ease infinite;
+}
+
+@keyframes puls {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.3; transform: scale(1.4); }
+}
+
+/* Openingstijden */
+.contact__uren {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact__uur {
+  display: flex;
+  justify-content: space-between;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.87rem;
+}
+
+.contact__uur:last-child {
+  border-bottom: none;
+}
+
+.contact__uur dt {
+  color: var(--grijs-licht);
+}
+
+.contact__uur dd {
+  color: var(--grijs);
+}
+
+.contact__uur--actief dd {
+  color: var(--wit);
+}
+
+.contact__knop {
+  display: block;
+  text-align: center;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.contact__knop:last-child {
+  margin-bottom: 0;
+}
+
+/* ------------------------------------------------
+   FOOTER
+------------------------------------------------ */
+.footer {
+  background: var(--zwart);
+  border-top: 1px solid var(--border);
+  padding: 26px 28px;
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.footer__link {
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  color: var(--grijs-donker);
+  transition: var(--tr);
+}
+
+.footer__link:hover {
+  color: var(--wit);
+}
+
+.footer__copy {
+  font-size: 10px;
+  color: var(--grijs-donker);
+}
+
+.footer__copy span {
+  color: var(--grijs);
+}
+
+/* ------------------------------------------------
+   SCROLL-ANIMATIES (via JS class)
+------------------------------------------------ */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.fade-in.is-zichtbaar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ------------------------------------------------
+   RESPONSIVE — TABLET (max 1020px)
+------------------------------------------------ */
+@media (max-width: 1020px) {
+  .waarom__layout,
+  .over-ons__layout {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .waarom__visueel {
+    display: none;
+  }
+
+  .contact__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ------------------------------------------------
+   RESPONSIVE — MOBIEL (max 768px)
+------------------------------------------------ */
+@media (max-width: 768px) {
+  .nav,
+  .header__acties {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 78vh;
+    padding: 60px 0 72px;
+  }
+
+  .hero__deco {
+    display: none;
+  }
+
+  .sectie {
+    padding: 70px 0;
+  }
+
+  .diensten__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta__banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 34px 24px;
+  }
+
+  .cta__knoppen {
+    width: 100%;
+  }
+
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .cta {
+    padding: 70px 0;
+  }
+}
+
+/* ------------------------------------------------
+   RESPONSIVE — KLEIN (max 480px)
+------------------------------------------------ */
+@media (max-width: 480px) {
+  .hero__knoppen {
+    flex-direction: column;
+  }
+
+  .knop--wit,
+  .knop--lijn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .urgentie-balk {
+    padding: 14px 20px;
+  }
+}
