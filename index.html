@@ -1,427 +1,100 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Carnivore Security | Beveiligingsbedrijf Groningen</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carnivore Security | Beveiliging in Noord-Nederland</title>
+  <meta name="description" content="Beveiliging voor objecten, evenementen, horeca, bouw, zorg en recreatie in Noord-Nederland. Persoonlijk geregeld, met één vast aanspreekpunt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ==================== HEADER ==================== -->
-  <header class="header" id="header">
-    <div class="container header__inner">
-
-      <a href="#" class="header__logo">
-        <span class="header__logo-schild">
-          <svg viewBox="0 0 20 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M10 0L0 4v7c0 6.1 4.3 11.7 10 13 5.7-1.3 10-6.9 10-13V4L10 0z"/>
-          </svg>
-        </span>
-        <span class="header__logo-naam">Carnivore Security</span>
-      </a>
-
-      <nav class="nav" id="nav" aria-label="Hoofdnavigatie">
-        <ul class="nav__lijst">
-          <li><a href="#diensten" class="nav__link">Diensten</a></li>
-          <li><a href="#waarom" class="nav__link">Waarom wij</a></li>
-          <li><a href="#over-ons" class="nav__link">Over ons</a></li>
-          <li><a href="#contact" class="nav__link">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="header__acties">
-        <a href="tel:0625046473" class="header__tel">06 25046473</a>
-        <a href="#contact" class="knop knop--wit">Offerte aanvragen</a>
-      </div>
-
-      <button class="hamburger" id="hamburger" aria-label="Menu openen" aria-expanded="false">
-        <span class="hamburger__lijn"></span>
-        <span class="hamburger__lijn"></span>
-        <span class="hamburger__lijn"></span>
-      </button>
-
-    </div>
-  </header>
-
-  <!-- Mobiel menu -->
-  <div class="mobiel-menu" id="mobiel-menu" aria-hidden="true">
-    <ul class="mobiel-menu__lijst">
-      <li><a href="#diensten" class="mobiel-menu__link">Diensten</a></li>
-      <li><a href="#waarom" class="mobiel-menu__link">Waarom wij</a></li>
-      <li><a href="#over-ons" class="mobiel-menu__link">Over ons</a></li>
-      <li><a href="#contact" class="mobiel-menu__link">Contact</a></li>
-    </ul>
-    <a href="#contact" class="knop knop--wit mobiel-menu__cta">Offerte aanvragen</a>
-  </div>
-
-  <main>
-
-    <!-- ==================== HERO ==================== -->
-    <section class="hero" id="home">
-      <div class="hero__raster" aria-hidden="true"></div>
-      <div class="hero__deco" aria-hidden="true">CS</div>
-
-      <div class="container hero__inhoud">
-        <div class="hero__eyebrow">
-          <span class="hero__eyebrow-lijn"></span>
-          <span>Beveiligingsbedrijf Noord-Nederland — actief sinds 2014</span>
-        </div>
-
-        <h1 class="hero__kop">
-          Beveiliging op maat,<br>
-          <em>altijd en overal</em><br>
-          in Noord-Nederland
-        </h1>
-
-        <p class="hero__tekst">
-          Carnivore Security is een professioneel beveiligingsbedrijf in Groningen. Al meer dan 10 jaar bieden wij betrouwbare, gediplomeerde beveiliging voor objecten, evenementen, zorginstellingen en meer.
-        </p>
-
+  <section class="hero" id="top">
+    <div class="container">
+      <header class="header">
+        <a href="#top" class="logo">CARNIVORE SECURITY</a>
+        <nav class="nav" aria-label="Hoofdmenu">
+          <a href="#diensten">Diensten</a>
+          <a href="#over">Over ons</a>
+          <a href="#contact" class="nav__contact">Contact</a>
+        </nav>
+      </header>
+      <div class="hero__inhoud">
+        <p class="hero__label">UIT SEBALDEBUREN · ACTIEF IN NOORD-NEDERLAND · SINDS 2022</p>
+        <h1>Beveiliging die rust geeft.</h1>
+        <p class="hero__tekst">Voor objecten, evenementen, horeca, bouw, zorg en recreatie. Persoonlijk geregeld, met één vast aanspreekpunt.</p>
         <div class="hero__knoppen">
-          <a href="#contact" class="knop knop--wit">Offerte aanvragen</a>
-          <a href="#diensten" class="knop knop--lijn">Onze diensten</a>
+          <a class="knop knop--wit" href="https://wa.me/31625046473?text=Hallo%20Carnivore%20Security%2C%20ik%20heb%20een%20vraag%20over%20beveiliging.">WhatsApp ons</a>
+          <a class="knop knop--lijn" href="tel:+31625046473">Bel 06 25 04 64 73</a>
         </div>
-
-        <div class="hero__stats">
-          <div class="hero__stat">
-            <span class="hero__stat-getal">10+</span>
-            <span class="hero__stat-label">Jaar ervaring</span>
-          </div>
-          <div class="hero__stat">
-            <span class="hero__stat-getal">100+</span>
-            <span class="hero__stat-label">Objecten &amp; evenementen</span>
-          </div>
-          <div class="hero__stat">
-            <span class="hero__stat-getal">Sinds 2014</span>
-            <span class="hero__stat-label">Actief in Noord-NL</span>
-          </div>
-          <div class="hero__stat">
-            <span class="hero__stat-getal">24/7</span>
-            <span class="hero__stat-label">Ad-Hoc lijn open</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Urgentie-balk -->
-    <div class="urgentie-balk">
-      <div class="container urgentie-balk__inner">
-        <span class="urgentie-balk__tekst">Ad-Hoc Lijn — dag en nacht bereikbaar voor spoed</span>
-        <a href="tel:0625046473" class="urgentie-balk__tel">&#9742; 06 25046473</a>
       </div>
     </div>
+  </section>
 
-    <!-- ==================== DIENSTEN ==================== -->
-    <section class="sectie diensten" id="diensten">
-      <div class="container">
-
-        <div class="sectie__hoofd">
-          <span class="sectie__label">Wat wij bieden</span>
-          <span class="sectie__streep"></span>
-          <h2 class="sectie__titel">Onze beveiligingsdiensten</h2>
-          <p class="sectie__intro">
-            Van objecten en zorginstellingen tot evenementen, havens en digitale veiligheid — wij bieden het volledige spectrum van professionele beveiliging met gediplomeerd personeel en een aanpak op maat.
-          </p>
-        </div>
-
-        <div class="diensten__grid">
-
-          <article class="dienst">
-            <div class="dienst__nr">01</div>
-            <h3 class="dienst__titel">Objectbeveiliging</h3>
-            <p class="dienst__tekst">Bewaking van bedrijfspanden, kantoren en terreinen. Onze beveiligers treden handelend op bij diefstal, fraude of geweld — altijd op basis van een risico-inventarisatie.</p>
-            <a href="#contact" class="dienst__link">Meer informatie <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="dienst">
-            <div class="dienst__nr">02</div>
-            <h3 class="dienst__titel">Zorgbeveiliging</h3>
-            <p class="dienst__tekst">Specialistische beveiliging voor ziekenhuizen, ggz-instellingen en woonzorgcentra. Wij optimaliseren de veiligheid voor personeel, cliënten en bezoekers.</p>
-            <a href="#contact" class="dienst__link">Meer informatie <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="dienst">
-            <div class="dienst__nr">03</div>
-            <h3 class="dienst__titel">Evenementenbeveiliging</h3>
-            <p class="dienst__tekst">Van festivals en concerten tot bedrijfsevents. Toegangscontrole, crowd control, basishulpverlening en een compleet beveiligingsplan voor vergunningverlening.</p>
-            <a href="#contact" class="dienst__link">Meer informatie <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="dienst">
-            <div class="dienst__nr">04</div>
-            <h3 class="dienst__titel">Horecabeveiliging</h3>
-            <p class="dienst__tekst">Portiersdiensten, sfeerhandhaving en toegangscontrole voor bars, clubs en restaurants. Wij creëren een prettige en veilige omgeving voor gasten en personeel.</p>
-            <a href="#contact" class="dienst__link">Meer informatie <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="dienst">
-            <div class="dienst__nr">05</div>
-            <h3 class="dienst__titel">Havenbeveiliging</h3>
-            <p class="dienst__tekst">Toegangscontrole, surveillance en toezicht op goederen en personeel in haven en omgeving. Wij garanderen een veilige werkplek zodat u zich kunt richten op uw bedrijf.</p>
-            <a href="#contact" class="dienst__link">Meer informatie <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="dienst">
-            <div class="dienst__nr">06</div>
-            <h3 class="dienst__titel">Bouwplaatsbeveiliging</h3>
-            <p class="dienst__tekst">Controlerondes, toegangscontrole en cameratoezicht op bouwterreinen. Wij beschermen uw materialen, apparatuur en personeel — ook buiten werktijden.</p>
-            <a href="#contact" class="dienst__link">Meer informatie <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="dienst">
-            <div class="dienst__nr">07</div>
-            <h3 class="dienst__titel">Recreatiebeveiliging</h3>
-            <p class="dienst__tekst">Veiligheid en rust op vakantieparken en recreatieterreinen. Onze beveiligers surveilleren, handhaven huisregels en zijn dag én nacht aanspreekpunt.</p>
-            <a href="#contact" class="dienst__link">Meer informatie <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="dienst">
-            <div class="dienst__nr">08</div>
-            <h3 class="dienst__titel">Receptiediensten</h3>
-            <p class="dienst__tekst">Een professionele eerste indruk gecombineerd met beveiliging. Onze receptionisten verzorgen gastvrije ontvangst en toegangsbeheer voor uw organisatie.</p>
-            <a href="#contact" class="dienst__link">Meer informatie <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="dienst">
-            <div class="dienst__nr">09</div>
-            <h3 class="dienst__titel">Cybersecurity</h3>
-            <p class="dienst__tekst">Fysieke beveiliging alleen is niet meer genoeg. Wij adviseren over digitale weerbaarheid, voeren risicoanalyses uit en verzorgen bewustwordingstrainingen.</p>
-            <a href="#contact" class="dienst__link">Meer informatie <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="dienst dienst--uitgelicht">
-            <div class="dienst__nr">10</div>
-            <h3 class="dienst__titel">Ad-Hoc Diensten</h3>
-            <p class="dienst__tekst">Spoedbeveiliging wanneer u het minst verwacht. Extra capaciteit, tijdelijke opdrachten of onverwachte situaties — onze Ad-Hoc lijn staat dag en nacht open.</p>
-            <a href="tel:0625046473" class="dienst__link">Direct bellen <span aria-hidden="true">→</span></a>
-          </article>
-
-        </div>
+  <section class="diensten" id="diensten">
+    <div class="container sectie">
+      <div class="diensten__kop">
+        <h2>Wat wij beveiligen</h2>
+        <p>Elke opdracht begint met een gesprek over uw locatie en wat u nodig heeft. Daarna stemmen we de inzet daarop af.</p>
       </div>
-    </section>
-
-    <!-- ==================== WAAROM WIJ ==================== -->
-    <section class="sectie waarom" id="waarom">
-      <div class="container waarom__layout">
-
-        <div class="waarom__inhoud">
-          <span class="sectie__label">Waarom Carnivore Security</span>
-          <span class="sectie__streep"></span>
-          <h2 class="sectie__titel">Kwaliteit en maatwerk staan bij ons centraal</h2>
-          <p class="sectie__intro">
-            Wij zijn een jong en fris beveiligingsbedrijf dat zich continu verdiept in het vak. Elk vraagstuk vraagt om een eigen aanpak — daar denken wij graag met u over mee.
-          </p>
-
-          <ol class="waarom__punten">
-
-            <li class="waarom__punt">
-              <span class="waarom__punt-nr">01</span>
-              <div>
-                <h3 class="waarom__punt-titel">Volledig gecertificeerd personeel</h3>
-                <p class="waarom__punt-tekst">Al onze beveiligers beschikken over de vereiste diploma's en certificaten conform de Wet particuliere beveiligingsorganisaties en recherchebureaus (Wpbr).</p>
-              </div>
-            </li>
-
-            <li class="waarom__punt">
-              <span class="waarom__punt-nr">02</span>
-              <div>
-                <h3 class="waarom__punt-titel">Snel schakelen, ook voor spoed</h3>
-                <p class="waarom__punt-tekst">Of het een langdurig contract betreft of een ad-hoc spoedklus — wij leveren altijd razendsnel de juiste expertise en capaciteit, dag en nacht.</p>
-              </div>
-            </li>
-
-            <li class="waarom__punt">
-              <span class="waarom__punt-nr">03</span>
-              <div>
-                <h3 class="waarom__punt-titel">Persoonlijk plan, transparante offerte</h3>
-                <p class="waarom__punt-tekst">We gaan in gesprek over uw situatie en stellen altijd een helder plan op — geen verborgen kosten, geen standaard oplossingen. Elk traject is uniek.</p>
-              </div>
-            </li>
-
-            <li class="waarom__punt">
-              <span class="waarom__punt-nr">04</span>
-              <div>
-                <h3 class="waarom__punt-titel">Proactief, niet reactief</h3>
-                <p class="waarom__punt-tekst">Wij zijn onveiligheid liever een stap voor. Goede beveiliging begint bij vooruitdenken en een grondige risico-inventarisatie — dat zit in ons DNA.</p>
-              </div>
-            </li>
-
-          </ol>
-        </div>
-
-        <div class="waarom__visueel" aria-hidden="true">
-          <div class="waarom__kader">
-            <span class="waarom__kader-deco">CS</span>
-            <div class="waarom__kader-lijn"></div>
-            <div class="waarom__kader-stat">
-              <span class="waarom__kader-getal">100+</span>
-              <span class="waarom__kader-label">Beveiligde objecten &amp; evenementen</span>
-            </div>
-            <div class="waarom__kader-stat">
-              <span class="waarom__kader-getal">Sinds 2014</span>
-              <span class="waarom__kader-label">Actief in Noord-Nederland</span>
-            </div>
-            <span class="waarom__kader-voet">Carnivore Security — Groningen</span>
-          </div>
-          <div class="waarom__kader-accent"></div>
-        </div>
-
+      <div class="diensten__grid">
+        <div class="dienst"><h3>Objectbeveiliging</h3><p>Toezicht en toegangscontrole bij bedrijfspanden en terreinen.</p></div>
+        <div class="dienst"><h3>Evenementbeveiliging</h3><p>Van dorpsfeest tot festival: toegang, toezicht en een veilige sfeer.</p></div>
+        <div class="dienst"><h3>Horecabeveiliging</h3><p>Rustig en gastvrij toezicht aan de deur en in de zaak.</p></div>
+        <div class="dienst"><h3>Bouwbeveiliging</h3><p>Bewaking van bouwplaatsen tegen diefstal en onbevoegden.</p></div>
+        <div class="dienst"><h3>Zorgbeveiliging</h3><p>Veiligheid voor medewerkers, cliënten en bezoekers, met oog voor de mens.</p></div>
+        <div class="dienst"><h3>Recreatiebeveiliging</h3><p>Toezicht op campings, parken en recreatieterreinen, vooral in het seizoen.</p></div>
       </div>
-    </section>
-
-    <!-- ==================== OVER ONS ==================== -->
-    <section class="sectie over-ons" id="over-ons">
-      <div class="container over-ons__layout">
-
-        <div class="over-ons__links">
-          <span class="sectie__label">Over ons bedrijf</span>
-          <span class="sectie__streep"></span>
-          <h2 class="sectie__titel">Al meer dan 10 jaar toonaangevend in Noord-Nederland</h2>
-          <a href="#contact" class="knop knop--wit over-ons__cta">Neem contact op</a>
-        </div>
-
-        <div class="over-ons__rechts">
-          <p class="over-ons__tekst">
-            Carnivore Security is actief sinds 2014 en uitgegroeid tot een betrouwbare beveiligingspartner voor bedrijven, organisaties en particulieren in Noord-Nederland. Vanuit onze vestiging in Sebaldeburen, Groningen zijn wij actief in de gehele regio.
-          </p>
-          <p class="over-ons__tekst">
-            Kwaliteit en de wensen van de klant staan altijd centraal. Ons team is optimaal opgeleid en getraind om met alle voorkomende situaties goed om te gaan. Wij denken altijd mee en staan altijd klaar.
-          </p>
-          <p class="over-ons__tekst">
-            Met meer dan 100 beveiligde objecten en evenementen op onze naam weten wij wat werkt. Toch behandelen wij elke opdracht als uniek — want elke situatie vraagt om een eigen aanpak.
-          </p>
-
-          <ul class="over-ons__kenmerken">
-            <li class="over-ons__kenmerk">Alle beveiligers gediplomeerd en gecertificeerd (Wpbr)</li>
-            <li class="over-ons__kenmerk">Actief in Groningen, Friesland en Noord-Nederland</li>
-            <li class="over-ons__kenmerk">Langdurige contracten én spoedopdrachten mogelijk</li>
-            <li class="over-ons__kenmerk">Ad-Hoc lijn dag en nacht bereikbaar</li>
-            <li class="over-ons__kenmerk">Eigenaar &amp; persoonlijk aanspreekpunt: Kevin van Duinen</li>
-          </ul>
-
-          <blockquote class="over-ons__citaat">
-            <p>"Elke situatie vraagt om maatwerk en overal is een oplossing voor. Wij denken altijd graag met u mee."</p>
-            <cite>— Kevin van Duinen, eigenaar Carnivore Security</cite>
-          </blockquote>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ==================== CTA ==================== -->
-    <section class="cta">
-      <div class="container cta__banner">
-        <div class="cta__tekst">
-          <h2 class="cta__kop">Klaar om uw beveiliging te versterken?</h2>
-          <p class="cta__sub">Vraag vandaag een vrijblijvende offerte aan. Wij reageren snel en persoonlijk.</p>
-        </div>
-        <div class="cta__knoppen">
-          <a href="#contact" class="knop knop--wit">Offerte aanvragen</a>
-          <a href="tel:0625046473" class="knop knop--lijn">Bel ons direct</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== CONTACT ==================== -->
-    <section class="sectie contact" id="contact">
-      <div class="container">
-
-        <span class="sectie__label">Neem contact op</span>
-        <span class="sectie__streep"></span>
-        <h2 class="sectie__titel">Wij staan voor u klaar</h2>
-
-        <div class="contact__grid">
-
-          <div class="contact__blok">
-            <h3 class="contact__blok-titel">Contactgegevens</h3>
-            <p class="contact__intro">Heeft u een vraag of wilt u een vrijblijvende offerte? Wij reageren snel en persoonlijk.</p>
-
-            <ul class="contact__lijst">
-              <li class="contact__item">
-                <span class="contact__item-icoon" aria-hidden="true">&#9742;</span>
-                <div>
-                  <span class="contact__item-label">Telefoon</span>
-                  <a href="tel:0625046473" class="contact__item-waarde">06 25046473</a>
-                </div>
-              </li>
-              <li class="contact__item">
-                <span class="contact__item-icoon" aria-hidden="true">&#9993;</span>
-                <div>
-                  <span class="contact__item-label">E-mail</span>
-                  <a href="mailto:info@carnivoresecurity.nl" class="contact__item-waarde">info@carnivoresecurity.nl</a>
-                </div>
-              </li>
-              <li class="contact__item">
-                <span class="contact__item-icoon" aria-hidden="true">&#9679;</span>
-                <div>
-                  <span class="contact__item-label">Adres</span>
-                  <span class="contact__item-waarde">Provincialeweg 37<br>9862 PB Sebaldeburen</span>
-                </div>
-              </li>
-              <li class="contact__item">
-                <span class="contact__item-icoon" aria-hidden="true">&#9673;</span>
-                <div>
-                  <span class="contact__item-label">Website</span>
-                  <a href="https://carnivoresecurity.nl" target="_blank" rel="noopener" class="contact__item-waarde">carnivoresecurity.nl</a>
-                </div>
-              </li>
-            </ul>
-
-            <div class="contact__adhoc">
-              <span class="contact__adhoc-dot"></span>
-              <span>Ad-Hoc lijn — dag en nacht open voor spoed</span>
-            </div>
-          </div>
-
-          <div class="contact__blok">
-            <h3 class="contact__blok-titel">Openingstijden</h3>
-            <dl class="contact__uren">
-              <div class="contact__uur">
-                <dt>Maandag – Vrijdag</dt>
-                <dd>09:00 – 17:00</dd>
-              </div>
-              <div class="contact__uur">
-                <dt>Zaterdag</dt>
-                <dd>10:00 – 14:00</dd>
-              </div>
-              <div class="contact__uur">
-                <dt>Zondag</dt>
-                <dd>Gesloten</dd>
-              </div>
-              <div class="contact__uur contact__uur--actief">
-                <dt>Ad-Hoc Lijn</dt>
-                <dd>24 / 7</dd>
-              </div>
-            </dl>
-          </div>
-
-          <div class="contact__blok">
-            <h3 class="contact__blok-titel">Direct schakelen</h3>
-            <p class="contact__intro">Spoedsituatie of een eerste gesprek? Wij zijn er voor u.</p>
-            <a href="#" class="knop knop--wit contact__knop">Offerte aanvragen</a>
-            <a href="tel:0625046473" class="knop knop--lijn contact__knop">Bel ons direct</a>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <nav class="footer__nav" aria-label="Juridische links">
-        <a href="#" class="footer__link">Privacybeleid</a>
-        <a href="#" class="footer__link">Algemene voorwaarden</a>
-        <a href="#" class="footer__link">Cookiebeleid</a>
-        <a href="#" class="footer__link">Disclaimer</a>
-      </nav>
-      <p class="footer__copy">&copy; 2025 <span>Carnivore Security — Kevin van Duinen</span></p>
     </div>
-  </footer>
+  </section>
 
-  <script src="script.js"></script>
+  <section class="over" id="over">
+    <div class="container sectie over__layout">
+      <div class="over__logo" role="img" aria-label="Carnivore Security"><span>CARNIVORE<br>SECURITY</span></div>
+      <div class="over__inhoud">
+        <h2>Persoonlijk, nuchter en betrouwbaar</h2>
+        <p class="over__tekst">Carnivore Security is in 2022 opgericht door Kevin van Duinen, vanuit Sebaldeburen. Sindsdien beveiligen wij objecten en evenementen in heel Noord-Nederland.</p>
+        <p class="over__tekst">U heeft één aanspreekpunt, van de eerste afspraak tot de laatste dienst. Wij werken met gecertificeerde beveiligers en maken afspraken die we nakomen.</p>
+        <div class="feiten">
+          <div><p class="feit__waarde">2022</p><p class="feit__label">Opgericht</p></div>
+          <div><p class="feit__waarde">ND 07088</p><p class="feit__label">Vergunning Justis · <a href="https://www.justis.nl/registers/wpbr-register">controleer</a></p></div>
+          <div><p class="feit__waarde">Noord</p><p class="feit__label">Groningen, Friesland, Drenthe</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact__layout">
+      <div class="contact__intro">
+        <h2>Laten we kennismaken</h2>
+        <p>Vertel kort wat u zoekt. Via WhatsApp reageren wij meestal dezelfde dag. Liever mailen? Dan hoort u binnen enkele werkdagen van ons.</p>
+      </div>
+      <div class="contact__opties">
+        <a class="optie optie--wit" href="https://wa.me/31625046473?text=Hallo%20Carnivore%20Security%2C%20ik%20heb%20een%20vraag%20over%20beveiliging.">
+          <span><span class="optie__label">SNELST · MEESTAL DEZELFDE DAG</span><span class="optie__waarde">WhatsApp ons</span></span>
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="optie" href="tel:+31625046473">
+          <span><span class="optie__label">BELLEN · WERKDAGEN, BIJ SPOED OOK DAARBUITEN</span><span class="optie__waarde">06 25 04 64 73</span></span>
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="optie" href="mailto:info@carnivoresecurity.nl?subject=Aanvraag%20beveiliging">
+          <span><span class="optie__label">E-MAIL · BINNEN ENKELE WERKDAGEN</span><span class="optie__waarde">info@carnivoresecurity.nl</span></span>
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="container footer__inhoud">
+        <p class="footer__gegevens">Carnivore Security is een handelsnaam van Orbadon · Provincialeweg 37, 9862 PB Sebaldeburen · KvK 84881275 · Btw-id NL004037147B10 · Vergunning Justis ND 07088</p>
+        <p class="footer__links"><a href="#">Privacy</a><a href="#">Voorwaarden</a><a href="#">Klachtenregeling</a></p>
+      </div>
+    </footer>
+  </section>
+
 </body>
 </html>
