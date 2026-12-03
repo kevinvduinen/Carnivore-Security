@@ -96,5 +96,31 @@
     </footer>
   </section>
 
+  <dialog class="melding" id="melding" aria-labelledby="melding-titel">
+    <p class="melding__label">MELDING</p>
+    <h2 id="melding-titel">Deze website is nog in aanbouw</h2>
+    <p>We werken nog aan de laatste onderdelen. Daarom ontbreekt op dit moment nog:</p>
+    <ul>
+      <li>onze algemene voorwaarden</li>
+      <li>onze privacyverklaring</li>
+      <li>foto's en ons logo</li>
+    </ul>
+    <p>U kunt ons wel gewoon bereiken via WhatsApp, telefoon of e-mail.</p>
+    <form method="dialog">
+      <button class="knop knop--zwart" autofocus>Begrepen</button>
+    </form>
+  </dialog>
+
+  <script>
+    (function () {
+      var melding = document.getElementById('melding');
+      if (!melding || typeof melding.showModal !== 'function') return;
+      melding.showModal();
+      melding.addEventListener('click', function (e) {
+        if (e.target === melding) melding.close();
+      });
+    })();
+  </script>
+
 </body>
 </html>

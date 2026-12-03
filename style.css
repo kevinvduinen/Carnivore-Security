@@ -77,3 +77,15 @@ h1 { margin-bottom: 32px; font-size: clamp(44px, 6vw, 80px); line-height: 1.02; 
 .footer__inhoud { padding-block: 32px; display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; font-size: 13px; color: #8F8F8F; }
 .footer__gegevens { max-width: 760px; }
 .footer__links { display: flex; flex-wrap: wrap; gap: 24px; }
+
+/* Melding: website in aanbouw */
+.melding { width: min(520px, calc(100% - 32px)); border: 0; padding: 40px; background: var(--white); color: var(--black); }
+.melding::backdrop { background: rgba(14, 14, 14, .7); }
+.melding__label { margin-bottom: 16px; font-size: 13px; letter-spacing: 0.2em; color: #5E5E5E; }
+.melding h2 { margin-bottom: 20px; font-size: clamp(26px, 4vw, 32px); }
+.melding p, .melding li { font-size: 16px; color: #3A3A3A; }
+.melding ul { margin: 12px 0 20px; padding-left: 20px; }
+.melding form { margin-top: 28px; }
+.knop--zwart { background: var(--black); color: var(--white); border: 0; padding: 17px 30px; font: 600 16px Inter, Arial, sans-serif; cursor: pointer; }
+.knop--zwart:hover { opacity: .85; }
+@media (max-width: 480px) { .melding { padding: 28px 24px; } }
