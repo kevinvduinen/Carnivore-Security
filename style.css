@@ -132,3 +132,23 @@ h1 { margin-bottom: 32px; font-size: clamp(44px, 6vw, 80px); line-height: 1.02; 
 
   .footer__inhoud { padding-block: 28px; }
 }
+
+/* Juridische pagina's */
+.juridisch { background: var(--white); }
+.juridisch__inhoud { max-width: 760px; padding-block: 96px 112px; }
+.juridisch__label { margin-bottom: 16px; font-size: 13px; letter-spacing: 0.2em; color: #5E5E5E; }
+.juridisch h1 { margin-bottom: 12px; font-size: clamp(36px, 5vw, 56px); }
+.juridisch__datum { margin-bottom: 40px; font-size: 14px; color: #5E5E5E; }
+.juridisch h2 { margin: 48px 0 16px; font-size: 24px; letter-spacing: -0.01em; }
+.juridisch p, .juridisch li { font-size: 17px; color: #3A3A3A; }
+.juridisch p { margin-bottom: 16px; }
+.juridisch ul, .juridisch ol { margin: 0 0 16px; padding-left: 22px; }
+.juridisch li { margin-bottom: 8px; }
+.juridisch a { text-decoration: underline; }
+.juridisch strong { color: var(--black); font-weight: 600; }
+.invullen { background: #FFE98A; color: var(--black); padding: 0 4px; }
+@media (max-width: 640px) {
+  .juridisch__inhoud { padding-block: 56px 72px; }
+  .juridisch h2 { margin-top: 36px; font-size: 21px; }
+  .juridisch p, .juridisch li { font-size: 16px; }
+}
