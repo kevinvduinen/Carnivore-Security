@@ -60,6 +60,15 @@ h1 { margin-bottom: 32px; font-size: clamp(44px, 6vw, 80px); line-height: 1.02; 
 .feit__label { font-size: 14px; color: #5E5E5E; }
 .feit__label a { text-decoration: underline; }
 
+/* Veelgestelde vragen */
+.vragen { background: var(--white); }
+.vragen .container { max-width: 824px; }
+.vragen h2 { margin-bottom: 40px; }
+.vragen details { border-top: 1px solid var(--line); padding: 22px 0; }
+.vragen summary { font-size: 18px; font-weight: 600; cursor: pointer; }
+.vragen p { margin-top: 12px; color: var(--muted); }
+.vragen a { text-decoration: underline; }
+
 /* Contact */
 .contact__layout { padding-block: 128px 104px; display: flex; flex-wrap: wrap; gap: 72px; align-items: flex-start; }
 .contact__intro { flex: 1 1 380px; min-width: 0; }
