@@ -9,6 +9,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://carnivoresecurity.nl/">
+  <meta property="og:title" content="Carnivore Security | Beveiliging in Noord-Nederland">
+  <meta property="og:description" content="Persoonlijk geregelde beveiliging in Groningen, Friesland en Drenthe.">
+  <meta property="og:image" content="https://carnivoresecurity.nl/img/delen.png">
 </head>
 <body>
 
@@ -120,6 +126,11 @@
     (function () {
       var melding = document.getElementById('melding');
       if (!melding || typeof melding.showModal !== 'function') return;
+      // Eenmaal per sessie; zonder sessionStorage (geblokkeerd) gewoon tonen.
+      try {
+        if (sessionStorage.getItem('melding')) return;
+        sessionStorage.setItem('melding', '1');
+      } catch (e) {}
       melding.showModal();
       melding.addEventListener('click', function (e) {
         if (e.target === melding) melding.close();
