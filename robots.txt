@@ -1,3 +1,5 @@
 # Alle zoekmachines en AI-crawlers mogen de hele site lezen
 User-agent: *
 Allow: /
+
+Sitemap: https://carnivoresecurity.nl/sitemap.xml
