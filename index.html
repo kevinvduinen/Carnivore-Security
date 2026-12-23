@@ -159,38 +159,5 @@
     </footer>
   </section>
 
-  <dialog class="melding" id="melding" aria-labelledby="melding-titel">
-    <img class="melding__logo" src="img/logo-zwart.png" alt="Carnivore Security" width="1200" height="441">
-    <p class="melding__label">MELDING</p>
-    <h2 id="melding-titel">Deze website is nog in aanbouw</h2>
-    <p>We werken nog aan de laatste onderdelen. Daarom ontbreekt op dit moment nog:</p>
-    <ul>
-      <li>onze algemene voorwaarden</li>
-      <li>onze privacyverklaring</li>
-      <li>onze klachtenregeling</li>
-      <li>eigen foto's (de huidige afbeeldingen zijn met AI gemaakt)</li>
-    </ul>
-    <p>U kunt ons wel gewoon bereiken via WhatsApp, telefoon of e-mail.</p>
-    <form method="dialog">
-      <button class="knop knop--zwart" autofocus>Begrepen</button>
-    </form>
-  </dialog>
-
-  <script>
-    (function () {
-      var melding = document.getElementById('melding');
-      if (!melding || typeof melding.showModal !== 'function') return;
-      // Eenmaal per sessie; zonder sessionStorage (geblokkeerd) gewoon tonen.
-      try {
-        if (sessionStorage.getItem('melding')) return;
-        sessionStorage.setItem('melding', '1');
-      } catch (e) {}
-      melding.showModal();
-      melding.addEventListener('click', function (e) {
-        if (e.target === melding) melding.close();
-      });
-    })();
-  </script>
-
 </body>
 </html>
