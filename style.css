@@ -10,7 +10,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-padding-top: 120px; }
+html { scroll-padding-top: 84px; }
 body { margin: 0; background: var(--black); color: var(--black); font-family: Inter, Arial, sans-serif; line-height: 1.6; }
 h1, h2, h3, p { margin: 0; }
 h1, h2 { font-family: var(--kop); font-weight: 600; }
@@ -103,7 +103,7 @@ h1 { font-weight: 700; margin-bottom: 32px; font-size: clamp(44px, 6vw, 84px); l
 
 /* Telefoon */
 @media (max-width: 640px) {
-  html { scroll-padding-top: 98px; }
+  html { scroll-padding-top: 62px; }
   .topbalk__links span { display: none; }
   .hero::after { background: rgba(0,6,46,.65); }
   .sectie { padding-block: 72px; }
