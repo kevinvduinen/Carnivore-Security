@@ -52,7 +52,6 @@ h1 { font-weight: 700; margin-bottom: 32px; font-size: clamp(38px, 5vw, 64px); l
 .diensten { background: var(--light); }
 .diensten__kop { display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-end; margin-bottom: 64px; }
 .diensten__kop h2 { max-width: 520px; }
-.diensten__kop p { font-size: 17px; color: var(--muted); max-width: 420px; }
 .diensten__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); column-gap: 64px; }
 .dienst { border-top: 2px solid var(--red); padding: 32px 0 40px; }
 .dienst h3 { margin-bottom: 8px; font-size: 20px; font-weight: 600; }
@@ -108,6 +107,13 @@ ul.over__tekst { padding-left: 22px; }
 
 /* Tablet: menu op één regel */
 @media (max-width: 900px) { .nav { gap: 20px; } }
+
+/* Smalle tablet en gekantelde telefoon: lage kop, nummer staat al in de bovenbalk */
+@media (max-width: 767px) {
+  .header { padding-block: 12px; }
+  .logo img { height: 40px; }
+  .nav__telefoon { display: none; }
+}
 
 /* Telefoon */
 @media (max-width: 640px) {
@@ -166,7 +172,6 @@ ul.over__tekst { padding-left: 22px; }
 .juridisch li { margin-bottom: 8px; }
 .juridisch a { text-decoration: underline; }
 .juridisch strong { color: var(--black); font-weight: 600; }
-.invullen { background: #FFE98A; color: var(--black); padding: 0 4px; }
 @media (max-width: 640px) {
   .juridisch__inhoud { padding-block: 56px 72px; }
   .juridisch h2 { margin-top: 36px; font-size: 21px; }
