@@ -131,7 +131,9 @@ ul.over__tekst { padding-left: 22px; }
   .nav a[href="#contact"] { padding: 10px 20px; margin-right: -20px; }
   .nav__contact { padding: 10px 18px; }
 
-  .hero__inhoud { padding: 56px 0 72px; }
+  .topbalk a[href^="tel:"] { padding-inline: 12px 20px; margin-inline: -12px -20px; color: var(--white); }
+  .hero__inhoud { padding: 40px 0 72px; }
+  .hero h1 { font-size: 32px; }
   h1 { margin-bottom: 24px; }
   .hero__tekst { margin-bottom: 36px; font-size: 18px; }
   .hero__knoppen { flex-direction: column; gap: 12px; }
