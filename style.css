@@ -1,4 +1,6 @@
 /* Carnivore Security */
+@font-face { font-family: 'Inter'; font-weight: 400 600; font-display: swap; src: url(fonts/inter.woff2) format('woff2'); }
+@font-face { font-family: 'Inter Tight'; font-weight: 500 700; font-display: swap; src: url(fonts/inter-tight.woff2) format('woff2'); }
 :root {
   --black: #00062E;
   --white: #FFFFFF;
